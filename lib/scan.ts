@@ -33,6 +33,10 @@ export type ScanOptions = {
   maxCandidates?: number
   concurrency?: number
   useCertLogs?: boolean
+  /** How long to wait for crt.sh. The website keeps this short; the daily Action can afford to wait. */
+  certTimeoutMs?: number
+  /** Extra tries for crt.sh, which is often slow or busy. */
+  certRetries?: number
   fetcher?: FetchLike
   now?: Date
 }
@@ -48,7 +52,7 @@ export async function scan(input: string, opts: ScanOptions = {}): Promise<ScanR
 
   const [original, certs] = await Promise.all([
     lookupDomain(target.domain, fetcher),
-    opts.useCertLogs === false ? Promise.resolve<CertSighting[] | null>(null) : certsMentioning(target.label, fetcher),
+    opts.useCertLogs === false ? Promise.resolve<CertSighting[] | null>(null) : certsWithRetry(target.label, fetcher, opts.certTimeoutMs ?? 20000, opts.certRetries ?? 0),
   ])
 
   const certFirstSeen = new Map<string, string>()
@@ -108,5 +112,13 @@ export async function scan(input: string, opts: ScanOptions = {}): Promise<ScanR
     unresolved,
     certLogs: opts.useCertLogs === false ? 'skipped' : certs ? 'ok' : 'unavailable',
     findings,
+  }
+}
+
+async function certsWithRetry(label: string, fetcher: FetchLike, timeoutMs: number, retries: number): Promise<CertSighting[] | null> {
+  for (let attempt = 0; ; attempt++) {
+    const certs = await certsMentioning(label, fetcher, timeoutMs)
+    if (certs || attempt >= retries) return certs
+    await new Promise((r) => setTimeout(r, 3000))
   }
 }

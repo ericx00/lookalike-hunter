@@ -22,7 +22,7 @@ async function main() {
 
   // One brand at a time, gently, so the public resolvers are never hammered.
   for (const brand of KENYA_BRANDS) {
-    const result = await scan(brand.domain, { concurrency: 12, now })
+    const result = await scan(brand.domain, { concurrency: 12, now, certTimeoutMs: 45000, certRetries: 2 })
     const findings = result.findings
       .filter((f) => f.risk !== 'low')
       .slice(0, MAX_PER_BRAND)

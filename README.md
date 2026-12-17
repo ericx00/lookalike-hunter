@@ -4,7 +4,7 @@ Find the fake domains copying a brand before its customers do.
 
 Type a domain such as `safaricom.co.ke`. The hunter builds up to 3,000 look-alikes, checks the 350 most likely in public DNS, reads Certificate Transparency logs for fresh HTTPS certificates, and ranks what it finds by risk. A daily GitHub Action runs the same engine over ten Kenyan brands that scammers copy most and publishes a watchlist.
 
-**Live site:** _added after the first deploy_
+**Live site:** https://lookalike-hunter.vercel.app
 
 ## Why it exists
 
