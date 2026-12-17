@@ -1,1 +1,1085 @@
-{ "updatedAt": null, "brands": [] }
+{
+  "updatedAt": "2026-12-17T14:33:41.066Z",
+  "brands": [
+    {
+      "name": "Safaricom (M-PESA)",
+      "domain": "safaricom.co.ke",
+      "checked": 321,
+      "registered": 13,
+      "unresolved": 0,
+      "certLogs": "unavailable",
+      "findings": [
+        {
+          "domain": "safarico.co.ke",
+          "display": "safarico.co.ke",
+          "technique": "omission",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "safaricom.co",
+          "display": "safaricom.co",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "safaricom.info",
+          "display": "safaricom.info",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "safaricom.site",
+          "display": "safaricom.site",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "safaricom.net",
+          "display": "safaricom.net",
+          "technique": "tld-swap",
+          "score": 50,
+          "risk": "medium",
+          "signals": [
+            "website",
+            "mail",
+            "parked"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "safaricom.com",
+          "display": "safaricom.com",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "safaricom.io",
+          "display": "safaricom.io",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "safaricom.live",
+          "display": "safaricom.live",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "safaricom.shop",
+          "display": "safaricom.shop",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "safaricom.vip",
+          "display": "safaricom.vip",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        }
+      ]
+    },
+    {
+      "name": "Kenya Revenue Authority",
+      "domain": "kra.go.ke",
+      "checked": 170,
+      "registered": 11,
+      "unresolved": 0,
+      "certLogs": "unavailable",
+      "findings": [
+        {
+          "domain": "cra.go.ke",
+          "display": "cra.go.ke",
+          "technique": "bitsquatting",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ira.go.ke",
+          "display": "ira.go.ke",
+          "technique": "replacement",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kra.com",
+          "display": "kra.com",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kra.live",
+          "display": "kra.live",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kra.net",
+          "display": "kra.net",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ksa.go.ke",
+          "display": "ksa.go.ke",
+          "technique": "bitsquatting",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kra.co.za",
+          "display": "kra.co.za",
+          "technique": "tld-swap",
+          "score": 50,
+          "risk": "medium",
+          "signals": [
+            "website",
+            "mail",
+            "parked"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kra.info",
+          "display": "kra.info",
+          "technique": "tld-swap",
+          "score": 50,
+          "risk": "medium",
+          "signals": [
+            "website",
+            "mail",
+            "parked"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kra.org",
+          "display": "kra.org",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        }
+      ]
+    },
+    {
+      "name": "eCitizen",
+      "domain": "ecitizen.go.ke",
+      "checked": 302,
+      "registered": 8,
+      "unresolved": 2,
+      "certLogs": "unavailable",
+      "findings": [
+        {
+          "domain": "ecitizen.net",
+          "display": "ecitizen.net",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ecitizen.info",
+          "display": "ecitizen.info",
+          "technique": "tld-swap",
+          "score": 45,
+          "risk": "medium",
+          "signals": [
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ecitizen.co.za",
+          "display": "ecitizen.co.za",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ecitizen.com",
+          "display": "ecitizen.com",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ecitizen.site",
+          "display": "ecitizen.site",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        }
+      ]
+    },
+    {
+      "name": "Kenya Power",
+      "domain": "kplc.co.ke",
+      "checked": 173,
+      "registered": 11,
+      "unresolved": 0,
+      "certLogs": "unavailable",
+      "findings": [
+        {
+          "domain": "kpc.co.ke",
+          "display": "kpc.co.ke",
+          "technique": "omission",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kplc.co",
+          "display": "kplc.co",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kplc.co.za",
+          "display": "kplc.co.za",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kplc.net",
+          "display": "kplc.net",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kpl.co.ke",
+          "display": "kpl.co.ke",
+          "technique": "omission",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kplc.org",
+          "display": "kplc.org",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kplc.site",
+          "display": "kplc.site",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kplc.xyz",
+          "display": "kplc.xyz",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        }
+      ]
+    },
+    {
+      "name": "KCB Group",
+      "domain": "kcbgroup.com",
+      "checked": 289,
+      "registered": 36,
+      "unresolved": 2,
+      "certLogs": "unavailable",
+      "findings": [
+        {
+          "domain": "cbgroup.com",
+          "display": "cbgroup.com",
+          "technique": "omission",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ckbgroup.com",
+          "display": "ckbgroup.com",
+          "technique": "transposition",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kabgroup.com",
+          "display": "kabgroup.com",
+          "technique": "bitsquatting",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kbbgroup.com",
+          "display": "kbbgroup.com",
+          "technique": "bitsquatting",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kcbgroup.co.ke",
+          "display": "kcbgroup.co.ke",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kcbgroups.com",
+          "display": "kcbgroups.com",
+          "technique": "addition",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kcbgruop.com",
+          "display": "kcbgruop.com",
+          "technique": "transposition",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kccgroup.com",
+          "display": "kccgroup.com",
+          "technique": "bitsquatting",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kdbgroup.com",
+          "display": "kdbgroup.com",
+          "technique": "replacement",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kvbgroup.com",
+          "display": "kvbgroup.com",
+          "technique": "replacement",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "lcbgroup.com",
+          "display": "lcbgroup.com",
+          "technique": "replacement",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "mcbgroup.com",
+          "display": "mcbgroup.com",
+          "technique": "replacement",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "mkcbgroup.com",
+          "display": "mkcbgroup.com",
+          "technique": "insertion",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kcbgroup.net",
+          "display": "kcbgroup.net",
+          "technique": "tld-swap",
+          "score": 45,
+          "risk": "medium",
+          "signals": [
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kcbgroupe.com",
+          "display": "kcbgroupe.com",
+          "technique": "addition",
+          "score": 45,
+          "risk": "medium",
+          "signals": [
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kchgroup.com",
+          "display": "kchgroup.com",
+          "technique": "replacement",
+          "score": 45,
+          "risk": "medium",
+          "signals": [
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ccbgroup.com",
+          "display": "ccbgroup.com",
+          "technique": "bitsquatting",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "icbgroup.com",
+          "display": "icbgroup.com",
+          "technique": "replacement",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kbgroup.com",
+          "display": "kbgroup.com",
+          "technique": "omission",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kccbgroup.com",
+          "display": "kccbgroup.com",
+          "technique": "repetition",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kcggroup.com",
+          "display": "kcggroup.com",
+          "technique": "replacement",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kcgroup.com",
+          "display": "kcgroup.com",
+          "technique": "omission",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kcjgroup.com",
+          "display": "kcjgroup.com",
+          "technique": "bitsquatting",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "kebgroup.com",
+          "display": "kebgroup.com",
+          "technique": "homoglyph",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ksbgroup.com",
+          "display": "ksbgroup.com",
+          "technique": "bitsquatting",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        }
+      ]
+    },
+    {
+      "name": "Equity Bank",
+      "domain": "equitybank.co.ke",
+      "checked": 334,
+      "registered": 9,
+      "unresolved": 1,
+      "certLogs": "ok",
+      "findings": [
+        {
+          "domain": "equitybank.co",
+          "display": "equitybank.co",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "equitybank.com",
+          "display": "equitybank.com",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "equitybank.info",
+          "display": "equitybank.info",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "equitybank.net",
+          "display": "equitybank.net",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "equitybank.online",
+          "display": "equitybank.online",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        }
+      ]
+    },
+    {
+      "name": "Co-operative Bank",
+      "domain": "co-opbank.co.ke",
+      "checked": 279,
+      "registered": 3,
+      "unresolved": 1,
+      "certLogs": "ok",
+      "findings": [
+        {
+          "domain": "co-opbank.co.za",
+          "display": "co-opbank.co.za",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "co-opbank.com",
+          "display": "co-opbank.com",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "co-opbank.online",
+          "display": "co-opbank.online",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        }
+      ]
+    },
+    {
+      "name": "NCBA",
+      "domain": "ncbagroup.com",
+      "checked": 315,
+      "registered": 15,
+      "unresolved": 1,
+      "certLogs": "unavailable",
+      "findings": [
+        {
+          "domain": "cbagroup.com",
+          "display": "cbagroup.com",
+          "technique": "omission",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "hcbagroup.com",
+          "display": "hcbagroup.com",
+          "technique": "replacement",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "nbagroup.com",
+          "display": "nbagroup.com",
+          "technique": "omission",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ncabgroup.com",
+          "display": "ncabgroup.com",
+          "technique": "transposition",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ncagroup.com",
+          "display": "ncagroup.com",
+          "technique": "omission",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ncbgroup.com",
+          "display": "ncbgroup.com",
+          "technique": "omission",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ncgagroup.com",
+          "display": "ncgagroup.com",
+          "technique": "replacement",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "nsbagroup.com",
+          "display": "nsbagroup.com",
+          "technique": "bitsquatting",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "ncragroup.com",
+          "display": "ncragroup.com",
+          "technique": "bitsquatting",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        }
+      ]
+    },
+    {
+      "name": "Stanbic Bank Kenya",
+      "domain": "stanbicbank.co.ke",
+      "checked": 349,
+      "registered": 16,
+      "unresolved": 0,
+      "certLogs": "unavailable",
+      "findings": []
+    },
+    {
+      "name": "Absa Bank Kenya",
+      "domain": "absabank.co.ke",
+      "checked": 272,
+      "registered": 11,
+      "unresolved": 0,
+      "certLogs": "unavailable",
+      "findings": [
+        {
+          "domain": "absabank.info",
+          "display": "absabank.info",
+          "technique": "tld-swap",
+          "score": 60,
+          "risk": "high",
+          "signals": [
+            "website",
+            "mail"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "absabank.co.za",
+          "display": "absabank.co.za",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "absabank.net",
+          "display": "absabank.net",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        },
+        {
+          "domain": "absabank.org",
+          "display": "absabank.org",
+          "technique": "tld-swap",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
+        }
+      ]
+    }
+  ]
+}
