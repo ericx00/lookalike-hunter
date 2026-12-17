@@ -1,0 +1,32 @@
+{
+  "name": "lookalike-hunter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Finds registered look-alike domains of a brand (typos, homoglyphs, swapped endings) using DNS-over-HTTPS and certificate transparency logs, then ranks them by phishing risk.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "watch:scan": "tsx scripts/watch.ts"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.20.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
