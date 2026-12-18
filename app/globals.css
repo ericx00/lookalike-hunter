@@ -1321,3 +1321,153 @@ input[type='checkbox'] {
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
+
+/* ============================================
+   INVESTIGATION BOARD LAYOUT
+   ============================================ */
+.investigation-board {
+  min-height: calc(100vh - 6rem);
+  background:
+    repeating-linear-gradient(0deg, transparent, transparent 1.5rem, rgba(139, 92, 42, 0.03) 1.5rem, rgba(139, 92, 42, 0.03) calc(1.5rem + 1px)),
+    repeating-linear-gradient(90deg, transparent, transparent 1.5rem, rgba(139, 92, 42, 0.03) 1.5rem, rgba(139, 92, 42, 0.03) calc(1.5rem + 1px));
+}
+@media (prefers-color-scheme: dark) {
+  .investigation-board {
+    background:
+      repeating-linear-gradient(0deg, transparent, transparent 1.5rem, rgba(255, 255, 255, 0.015) 1.5rem, rgba(255, 255, 255, 0.015) calc(1.5rem + 1px)),
+      repeating-linear-gradient(90deg, transparent, transparent 1.5rem, rgba(255, 255, 255, 0.015) 1.5rem, rgba(255, 255, 255, 0.015) calc(1.5rem + 1px));
+  }
+}
+
+.board-header {
+  text-align: center;
+  padding: var(--s-6) var(--s-4) var(--s-4);
+}
+.case-badge {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: var(--t-sm);
+  font-weight: 700;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  padding: var(--s-1) var(--s-4);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: var(--s-3);
+}
+.board-header h1 {
+  font-family: var(--serif);
+  font-size: var(--t-2xl);
+  text-transform: none;
+  margin: var(--s-2) 0;
+}
+.case-subtitle {
+  font-family: var(--mono);
+  font-size: var(--t-sm);
+  color: var(--muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.board-layout {
+  display: grid;
+  gap: var(--s-5);
+  padding: var(--s-4);
+  max-width: 80rem;
+  margin: 0 auto;
+}
+@media (min-width: 60rem) {
+  .board-layout {
+    grid-template-columns: 18rem 1fr;
+    gap: var(--s-6);
+    padding: var(--s-5) var(--s-6);
+  }
+}
+
+/* Pinned notes — sticky notes on the board */
+.board-notes {
+  display: grid;
+  gap: var(--s-4);
+  align-content: start;
+}
+@media (min-width: 60rem) {
+  .board-notes {
+    position: sticky;
+    top: 5rem;
+    align-self: start;
+  }
+}
+.pinned-note {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--s-4);
+  box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.08);
+  transform: rotate(-0.5deg);
+}
+.pinned-note:nth-child(2) { transform: rotate(0.7deg); }
+.pinned-note:nth-child(3) { transform: rotate(-0.3deg); }
+.pinned-note--evidence {
+  border-left: 3px solid var(--accent);
+}
+.pinned-note--warning {
+  border-left: 3px solid var(--warn, #d97706);
+}
+
+/* Pin decoration */
+.pin {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 12px;
+  background: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+.pinned-note:nth-child(2) .pin { left: 40%; }
+.pinned-note:nth-child(3) .pin { left: 60%; }
+
+.pinned-note h2 {
+  font-family: var(--mono);
+  font-size: var(--t-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin: 0 0 var(--s-2);
+}
+.pinned-note p {
+  font-size: var(--t-sm);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.technique-list {
+  margin: 0;
+  display: grid;
+  gap: var(--s-3);
+}
+.technique-list div {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: var(--s-2);
+  align-items: baseline;
+}
+.technique-list dt {
+  font-family: var(--serif);
+  font-size: var(--t-md);
+  font-weight: 700;
+  color: var(--accent);
+}
+.technique-list dd {
+  font-size: var(--t-sm);
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Main area — the scanner takes the stage */
+.board-main {
+  min-width: 0;
+}

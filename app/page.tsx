@@ -2,37 +2,55 @@ import { Scanner } from './scanner'
 
 export default function Home() {
   return (
-    <>
-      <section className="hero section-tight">
-        <div>
-          <ul className="eyebrow" aria-label="Highlights">
-            <li>Free</li>
-            <li>Passive lookups only</li>
-            <li>Built for East Africa</li>
-          </ul>
-          <h1>Find the fake sites copying a brand</h1>
-          <p className="lead">
-            Type a domain. The hunter builds hundreds of look-alikes, from swapped letters to Cyrillic twins and
-            &ldquo;-mpesa&rdquo; add-ons, then checks which ones someone has registered, which can send email, and which
-            got an HTTPS certificate this month.
-          </p>
-        </div>
-        <dl className="facts">
-          <div>
-            <dt>Tricks covered</dt>
-            <dd>13</dd>
+    <div className="investigation-board">
+      <div className="board-header">
+        <div className="case-badge">CASE FILE</div>
+        <h1>Lookalike Hunter</h1>
+        <p className="case-subtitle">Domain Impersonation Investigation Unit</p>
+      </div>
+
+      <div className="board-layout">
+        <aside className="board-notes">
+          <div className="pinned-note">
+            <div className="pin" aria-hidden="true" />
+            <h2>How it works</h2>
+            <p>
+              Type a domain. The hunter builds hundreds of look-alikes, from swapped letters to Cyrillic twins and
+              &ldquo;-mpesa&rdquo; add-ons, then checks which ones someone has registered.
+            </p>
           </div>
-          <div>
-            <dt>Look-alikes per check</dt>
-            <dd>Up to 410</dd>
+          <div className="pinned-note pinned-note--evidence">
+            <div className="pin" aria-hidden="true" />
+            <h2>Techniques</h2>
+            <dl className="technique-list">
+              <div>
+                <dt>13</dt>
+                <dd>Spoofing tricks covered</dd>
+              </div>
+              <div>
+                <dt>410+</dt>
+                <dd>Look-alikes per check</dd>
+              </div>
+              <div>
+                <dt>.co.ke</dt>
+                <dd>East African TLDs included</dd>
+              </div>
+            </dl>
           </div>
-          <div>
-            <dt>East African endings</dt>
-            <dd>.co.ke, .ke, .africa and more</dd>
+          <div className="pinned-note pinned-note--warning">
+            <div className="pin" aria-hidden="true" />
+            <h2>Notice</h2>
+            <p>
+              Passive lookups only. No active scanning. Free to use.
+              A registered look-alike is not proof of phishing &mdash; brands often buy them for protection.
+            </p>
           </div>
-        </dl>
-      </section>
-      <Scanner />
-    </>
+        </aside>
+
+        <main className="board-main">
+          <Scanner />
+        </main>
+      </div>
+    </div>
   )
 }
