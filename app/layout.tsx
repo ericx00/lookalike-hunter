@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   colorScheme: 'light dark',
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
-    { media: '(prefers-color-scheme: dark)', color: '#151a1f' },
+    { media: '(prefers-color-scheme: light)', color: '#f5f0e8' },
+    { media: '(prefers-color-scheme: dark)', color: '#1a1510' },
   ],
 }
 
@@ -32,9 +32,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <div className="wrap">
             <Link className="brand" href="/">
               <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-                <rect width="32" height="32" rx="7" fill="var(--accent)" />
-                <circle cx="14" cy="14" r="6" fill="none" stroke="var(--accent-text)" strokeWidth="3" />
-                <path d="M18.5 18.5 24 24" stroke="var(--accent-text)" strokeWidth="3" strokeLinecap="round" />
+                <rect width="32" height="32" rx="6" fill="var(--surface-2)" stroke="var(--accent)" strokeWidth="1.5" />
+                <circle cx="13" cy="13" r="6.5" fill="none" stroke="var(--accent)" strokeWidth="2.5" />
+                <circle cx="13" cy="13" r="3" fill="var(--accent)" opacity="0.2" />
+                <path d="M18 18 25 25" stroke="var(--accent)" strokeWidth="3" strokeLinecap="round" />
               </svg>
               {SITE_NAME}
             </Link>
