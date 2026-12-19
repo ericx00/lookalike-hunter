@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:57:35.002Z",
+  "updatedAt": "2026-12-19T10:29:26.321Z",
   "brands": [
     {
       "name": "Safaricom (M-PESA)",
@@ -497,7 +497,7 @@
       "checked": 289,
       "registered": 36,
       "unresolved": 2,
-      "certLogs": "ok",
+      "certLogs": "unavailable",
       "findings": [
         {
           "domain": "cbgroup.com",
@@ -820,7 +820,7 @@
       "checked": 334,
       "registered": 9,
       "unresolved": 1,
-      "certLogs": "unavailable",
+      "certLogs": "ok",
       "findings": [
         {
           "domain": "equitybank.co",
