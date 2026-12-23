@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:27:25.099Z",
+  "updatedAt": "2026-12-23T12:00:20.028Z",
   "brands": [
     {
       "name": "Safaricom (M-PESA)",
@@ -482,7 +482,7 @@
       "checked": 302,
       "registered": 8,
       "unresolved": 2,
-      "certLogs": "ok",
+      "certLogs": "unavailable",
       "findings": [
         {
           "domain": "ecitizen.net",
@@ -663,7 +663,7 @@
       "checked": 289,
       "registered": 36,
       "unresolved": 2,
-      "certLogs": "ok",
+      "certLogs": "unavailable",
       "findings": [
         {
           "domain": "cbgroup.com",
@@ -1107,19 +1107,6 @@
       "certLogs": "ok",
       "findings": [
         {
-          "domain": "cbagroup.com",
-          "display": "cbagroup.com",
-          "technique": "omission",
-          "score": 60,
-          "risk": "high",
-          "signals": [
-            "website",
-            "mail"
-          ],
-          "firstSeen": "2026-12-17",
-          "certFirstSeen": null
-        },
-        {
           "domain": "hcbagroup.com",
           "display": "hcbagroup.com",
           "technique": "replacement",
@@ -1209,6 +1196,20 @@
           ],
           "firstSeen": "2026-12-17",
           "certFirstSeen": null
+        },
+        {
+          "domain": "cbagroup.com",
+          "display": "cbagroup.com",
+          "technique": "omission",
+          "score": 40,
+          "risk": "medium",
+          "signals": [
+            "website",
+            "mail",
+            "same-ns"
+          ],
+          "firstSeen": "2026-12-17",
+          "certFirstSeen": null
         }
       ]
     },
@@ -1216,9 +1217,9 @@
       "name": "Stanbic Bank Kenya",
       "domain": "stanbicbank.co.ke",
       "checked": 349,
-      "registered": 16,
+      "registered": 17,
       "unresolved": 0,
-      "certLogs": "unavailable",
+      "certLogs": "ok",
       "findings": []
     },
     {
@@ -1227,7 +1228,7 @@
       "checked": 272,
       "registered": 11,
       "unresolved": 0,
-      "certLogs": "unavailable",
+      "certLogs": "ok",
       "findings": [
         {
           "domain": "absabank.info",
