@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:26:38.062Z",
+  "updatedAt": "2027-01-02T11:58:39.292Z",
   "brands": [
     {
       "name": "Safaricom (M-PESA)",
@@ -163,8 +163,8 @@
     {
       "name": "Kenya Revenue Authority",
       "domain": "kra.go.ke",
-      "checked": 192,
-      "registered": 26,
+      "checked": 176,
+      "registered": 17,
       "unresolved": 0,
       "certLogs": "ok",
       "findings": [
@@ -181,20 +181,6 @@
           ],
           "firstSeen": "2027-01-01",
           "certFirstSeen": "2026-06-23T00:00:00"
-        },
-        {
-          "domain": "kra--34.cc",
-          "display": "kra--34.cc",
-          "technique": "cert-log",
-          "score": 68,
-          "risk": "high",
-          "signals": [
-            "website",
-            "mail",
-            "cert"
-          ],
-          "firstSeen": "2027-01-01",
-          "certFirstSeen": "2026-10-04T11:04:39"
         },
         {
           "domain": "cra.go.ke",
@@ -303,97 +289,6 @@
           "certFirstSeen": null
         },
         {
-          "domain": "kra--13.cc",
-          "display": "kra--13.cc",
-          "technique": "cert-log",
-          "score": 48,
-          "risk": "medium",
-          "signals": [
-            "website",
-            "cert"
-          ],
-          "firstSeen": "2027-01-01",
-          "certFirstSeen": "2026-10-08T10:56:59"
-        },
-        {
-          "domain": "kra--14.cc",
-          "display": "kra--14.cc",
-          "technique": "cert-log",
-          "score": 48,
-          "risk": "medium",
-          "signals": [
-            "website",
-            "cert"
-          ],
-          "firstSeen": "2027-01-01",
-          "certFirstSeen": "2026-10-08T00:00:00"
-        },
-        {
-          "domain": "kra--15.cc",
-          "display": "kra--15.cc",
-          "technique": "cert-log",
-          "score": 48,
-          "risk": "medium",
-          "signals": [
-            "website",
-            "cert"
-          ],
-          "firstSeen": "2027-01-01",
-          "certFirstSeen": "2026-10-08T10:57:04"
-        },
-        {
-          "domain": "kra--21.cc",
-          "display": "kra--21.cc",
-          "technique": "cert-log",
-          "score": 48,
-          "risk": "medium",
-          "signals": [
-            "website",
-            "cert"
-          ],
-          "firstSeen": "2027-01-01",
-          "certFirstSeen": "2026-10-09T06:42:01"
-        },
-        {
-          "domain": "kra--32.cc",
-          "display": "kra--32.cc",
-          "technique": "cert-log",
-          "score": 48,
-          "risk": "medium",
-          "signals": [
-            "website",
-            "cert"
-          ],
-          "firstSeen": "2027-01-01",
-          "certFirstSeen": "2026-10-13T03:58:47"
-        },
-        {
-          "domain": "kra--38.cc",
-          "display": "kra--38.cc",
-          "technique": "cert-log",
-          "score": 48,
-          "risk": "medium",
-          "signals": [
-            "website",
-            "cert"
-          ],
-          "firstSeen": "2027-01-01",
-          "certFirstSeen": "2026-10-07T09:11:46"
-        },
-        {
-          "domain": "kra--46------c-c.ru",
-          "display": "kra--46------c-c.ru",
-          "technique": "cert-log",
-          "score": 48,
-          "risk": "medium",
-          "signals": [
-            "website",
-            "cert"
-          ],
-          "firstSeen": "2027-01-01",
-          "certFirstSeen": "2026-10-07T16:42:09"
-        },
-        {
           "domain": "kra--47------c-c.ru",
           "display": "kra--47------c-c.ru",
           "technique": "cert-log",
@@ -405,19 +300,6 @@
           ],
           "firstSeen": "2027-01-01",
           "certFirstSeen": "2026-10-07T08:54:46"
-        },
-        {
-          "domain": "kra--5.cc",
-          "display": "kra--5.cc",
-          "technique": "cert-log",
-          "score": 48,
-          "risk": "medium",
-          "signals": [
-            "website",
-            "cert"
-          ],
-          "firstSeen": "2027-01-01",
-          "certFirstSeen": "2026-10-09T06:27:10"
         },
         {
           "domain": "kra.org",
@@ -481,7 +363,7 @@
       "checked": 302,
       "registered": 8,
       "unresolved": 2,
-      "certLogs": "unavailable",
+      "certLogs": "ok",
       "findings": [
         {
           "domain": "ecitizen.net",
